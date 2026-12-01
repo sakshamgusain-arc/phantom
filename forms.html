@@ -3,12 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Phantom</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="box">
+    <h1>lets's known about you......</h1>
+    <p>fill your deatils to get started......</p>
     <form action="/forms.html" method="get">
         <fieldset>
-            <legend>Enter Your Name</legend>
+            <legend>Personal Information</legend>
             <label for="Name">Enter First Name :-</label>
             <input type="text" name="Name" id="Name" placeholder="enter your first name" required><br><br>
             <label for="lastName">Enter your last Name :-<label>
@@ -16,12 +20,13 @@
 
         </fieldset>
         <fieldset>
-            <legend>Enter Your Email:-</legend>
+            <legend>Contact Details</legend>
             <label for="mail">E-mail:-</label>
-            <input type="email" name="mail" id="mail" placeholder="E-mail" required>
-        </fieldset>
-         
+            <input type="email" name="mail" id="mail" placeholder="example@gmail.com" required>
+        </fieldset><br>
+         <button type="submit">Submit Details</button>
 
     </form>
+    </div>
 </body>
 </html>
